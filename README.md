@@ -1,19 +1,10 @@
 # LegalZoom
 
-AI-powered legal assistance for Antigravity: review contracts, research legal topics, compare business structures, explore LLC formation packages, and connect with licensed LegalZoom attorneys.
+Connect Antigravity to LegalZoom's hosted MCP server to research legal topics, compare business structures, explore LLC formation packages, and connect with licensed LegalZoom attorneys through natural conversation.
 
 > **Disclaimer:** LegalZoom is not a law firm and does not provide legal advice. AI-generated analysis is for informational purposes only and should be reviewed by a qualified attorney before you rely on it for legal decisions.
 
-## Skills
-
-| Skill | Description |
-| --- | --- |
-| `/review-contract` | Provision-by-provision contract review with risk-scored findings, suggested redlines, and attorney review triggers |
-| `/attorney-assist` | Check Business Attorney Plan entitlements, browse attorney availability, upload documents, and request attorney review |
-| `/business-formation` | Compare business structures (LLC, corporation, nonprofit, DBA), walk through LLC formation intake, and view state-specific package pricing |
-| `/legal-research` | Search LegalZoom legal education articles and product information with source citations |
-
-## Bundled MCP Server
+## MCP Server
 
 This plugin connects to LegalZoom's hosted Streamable HTTP MCP server (`https://www.legalzoom.com/mcp/antigravity/v1`) using OAuth 2.0 with PKCE.
 
@@ -30,8 +21,8 @@ Included tool groups:
 ## Local Validation and Install
 
 ```bash
-agy plugin validate --strict ./legalzoom-antigravity-plugin
-agy plugin install ./legalzoom-antigravity-plugin
+agy plugin validate --strict .
+agy plugin install .
 agy plugin list
 ```
 

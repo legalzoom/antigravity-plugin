@@ -3,11 +3,11 @@
   "name": "legalzoom",
   "displayName": "LegalZoom",
   "version": "1.0.0",
-  "description": "Review contracts, research legal topics, compare business structures, explore LLC packages, and connect with LegalZoom attorneys.",
+  "description": "Research legal topics, compare business structures, explore LLC formation packages, and connect with licensed LegalZoom attorneys via MCP.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Review this contract for risk and flag clauses to negotiate",
-    "Compare forming an LLC versus a corporation for my business",
+    "Compare forming an LLC versus a corporation for my business with LegalZoom",
+    "Search LegalZoom articles on trademark registration and business compliance",
     "Check my LegalZoom attorney consultation benefits and help me book a review"
   ],
   "author": {
@@ -15,11 +15,11 @@
     "url": "https://www.legalzoom.com"
   },
   "homepage": "https://www.legalzoom.com",
+  "repository": "https://github.com/legalzoom/antigravity-plugin",
   "license": "Proprietary",
   "keywords": [
     "legalzoom",
     "legal",
-    "contracts",
     "attorney",
     "llc",
     "business-formation"
