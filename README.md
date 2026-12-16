@@ -30,3 +30,7 @@ agy plugin list
 
 - **Authentication errors (`401` / `403`):** Open **Customizations > Installed > LegalZoom > MCP** in the Antigravity App (or run `/mcp` in the Antigravity CLI) and re-authenticate the LegalZoom server.
 - **Support:** Visit [legalzoom.com/contact](https://www.legalzoom.com/contact) for account and plan assistance.
+
+## License
+
+The LegalZoom Antigravity plugin software and documentation are licensed under the MIT License ([LICENSE](LICENSE)). The LegalZoom logo at assets/logo.png is not included in the MIT grant; see [NOTICE](NOTICE) for the limited permissions that apply to the official plugin.
